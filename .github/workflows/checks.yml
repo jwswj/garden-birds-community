@@ -1,0 +1,38 @@
+name: Checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  viewer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 scripts/privacy.py --history
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with:
+          go-version-file: bridge/go.mod
+          cache: false
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: go vet ./... && go test -race ./...
+        working-directory: bridge
+      - run: |
+          HOME="$RUNNER_TEMP" ./scripts/setup.sh
+          docker compose --env-file "$RUNNER_TEMP/.config/garden-birds/viewer.env" --profile local config --quiet
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Test with a fresh iPhone simulator
+        working-directory: apps/ios
+        run: |
+          device=$(xcrun simctl list devices available --json | python3 -c 'import json,sys; print(next(d["udid"] for group in json.load(sys.stdin)["devices"].values() for d in group if d["name"].startswith("iPhone")))')
+          xcodebuild -quiet -project GardenBirds.xcodeproj -scheme GardenBirds \
+            -destination "platform=iOS Simulator,id=$device" \
+            -parallel-testing-enabled NO CODE_SIGNING_ALLOWED=NO test
