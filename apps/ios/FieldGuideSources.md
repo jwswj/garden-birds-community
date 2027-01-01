@@ -1,0 +1,65 @@
+# Field guide references
+
+Each [bird profile](GardenBirds/BirdProfile.swift) describes how to recognise the bird, where to look and how it finds food. The [daily notes and activities](GardenBirds/FieldGuide.swift) and [rotating facts](GardenBirds/DailyFacts.json) are written for children. The links below are for adults who want to check a detail or learn more. The app does not open these pages. It matches the scientific name supplied by BirdNET even when a reference uses a different English name or spelling.
+
+- [Australian Magpie](https://birdlife.org.au/bird-profiles/australian-magpie/)
+- [Black-faced Cuckoo-shrike](https://birdlife.org.au/bird-profiles/black-faced-cuckoo-shrike/)
+- [Common Bronzewing](https://australian.museum/learn/animals/birds/common-bronzewing/)
+- [Eastern Koel](https://birdlife.org.au/bird-profiles/eastern-koel/)
+- [Eastern Spinebill](https://birdlife.org.au/bird-profiles/eastern-spinebill/)
+- [Eastern Yellow Robin](https://australian.museum/learn/animals/birds/eastern-yellow-robin-eopsaltria-australis/)
+- [Fan-tailed Cuckoo](https://library.bmcc.nsw.gov.au/client/en_AU/search/asset/1018801/0#page=81)
+- [Galah](https://birdlife.org.au/bird-profiles/galah/)
+- [Golden Whistler](https://australian.museum/learn/animals/birds/golden-whistler/)
+- [Grey Fantail](https://media.australian.museum/media/dd/Uploads/Documents/38138/ams370_vXIX_09_lowres.5ec9b66.pdf#page=21)
+- [Grey Shrike-thrush](https://australian.museum/learn/animals/birds/grey-shrike-thrush-colluricincla-harmonica/)
+- [Laughing Kookaburra](https://birdlife.org.au/bird-profiles/laughing-kookaburra/)
+- [Little Corella](https://australian.museum/learn/animals/birds/little-corella/)
+- [Little Raven](https://www.mrsc.vic.gov.au/files/assets/public/v/3/live-amp-work/environment/bird-guide_web.pdf#page=43)
+- [Long-billed Corella](https://australian.museum/learn/animals/birds/long-billed-corella/)
+- [Red Wattlebird](https://birdlife.org.au/bird-profiles/red-wattlebird/)
+- [Rufous Whistler](https://birdlife.org.au/bird-profiles/rufous-whistler/)
+- [Shining Bronze-Cuckoo](https://absa.asn.au/wp-content/uploads/2015/01/Shining-Bronze-Cuckoo.pdf#page=1)
+- [Silvereye](https://birdlife.org.au/bird-profiles/silvereye/)
+- [Spotted Pardalote](https://birdlife.org.au/bird-profiles/spotted-pardalote/)
+- [Sulphur-crested Cockatoo](https://birdlife.org.au/bird-profiles/sulphur-crested-cockatoo/)
+- [White-throated Treecreeper](https://australian.museum/learn/animals/birds/white-throated-treecreeper/)
+- [Yellow-faced Honeyeater](https://birdlife.org.au/bird-profiles/yellow-faced-honeyeater/)
+
+## More species and daily activities
+
+The three-week cycle mixes species profiles with observations about bird anatomy and behaviour. The questions invite children to explore the gallery and recordings. These additional sources cover recent visitors and the shared topics.
+
+- [Pied Currawong - BirdLife Australia](https://birdlife.org.au/bird-profiles/pied-currawong/)
+- [Grey Butcherbird - BirdLife Australia](https://birdlife.org.au/bird-profiles/grey-butcherbird)
+- [Superb Fairy-wren - The Australian Museum](https://australian.museum/learn/animals/birds/superb-fairy-wren/)
+- [Sacred Kingfisher - The Australian Museum](https://australian.museum/learn/animals/birds/sacred-kingfisher-todiramphus-sanctus/)
+- [Brown Thornbill - The Australian Museum](https://australian.museum/learn/animals/birds/brown-thornbill/)
+- [Peregrine Falcon - BirdLife Australia](https://birdlife.org.au/bird-profiles/peregrine-falcon/)
+- [White-winged Chough - BirdLife Australia](https://birdlife.org.au/bird-profiles/white-winged-chough/)
+- [Rainbow Lorikeet - BirdLife Australia](https://birdlife.org.au/bird-profiles/rainbow-lorikeet)
+- [Yellow-tailed Black-Cockatoo - The Australian Museum](https://australian.museum/learn/animals/birds/yellow-tailed-black-cockatoo/)
+- [Australian King-Parrot - The Australian Museum](https://australian.museum/learn/animals/birds/australian-king-parrot/)
+- [Superb Lyrebird - BirdLife Australia](https://birdlife.org.au/bird-profiles/superb-lyrebird/)
+- [Common Blackbird - The Australian Museum](https://australian.museum/learn/animals/birds/common-blackbird/)
+- [Spotted Quail-thrush - BirdLife Australia](https://birdlife.org.au/bird-profiles/spotted-quail-thrush/)
+- [Little Raven | Grasslands](https://grasslands.ecolinc.vic.edu.au/fieldguide/fauna/little-raven)
+- [European greenfinch](https://en.wikipedia.org/wiki/European_greenfinch)
+- [Caspian Tern Life History, All About Birds, Cornell Lab of Ornithology](https://www.allaboutbirds.org/guide/caspian_tern/lifehistory)
+- [Common Name/Scientific name: **Fan-tailed Cuckoo/Cacomantis flabelliformis**](https://www.friendsofmaroochybotanicgardens.org.au/wp-content/uploads/2023/10/Fantailed-Cuckoo.pdf#page=1)
+- [Grey Fantail - ClimateWatch Australia- Citizen Science App](https://www.climatewatch.org.au/species/birds/grey-fantail)
+- [Long-billed Corella feeding observations](https://afo.birdlife.org.au/afo/index.php/afo/article/download/1284/1816#page=2)
+- [Bird Academy's A-to-Z Glossary of Bird Terms | Bird Academy • The Cornell Lab](https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/)
+- [Cornell Lab of Ornithology on feather structure](https://academy.allaboutbirds.org/features/all-about-feathers/how-feathers-are-built.php)
+- [Cornell Lab of Ornithology on moult](https://www.allaboutbirds.org/news/the-basics-feather-molt/)
+
+## Additional profiles
+
+- [New Holland Honeyeater, Australian Museum](https://australian.museum/learn/animals/birds/new-holland-honeyeater/)
+- [Australian Boobook, Australian Museum](https://australian.museum/learn/animals/birds/southern-boobook-owl/)
+- [Olive-backed Oriole, Macedon Ranges bird guide](https://www.mrsc.vic.gov.au/files/assets/public/live-amp-work/environment/bird-guide_web.pdf#page=79) and [Friends of Maroochy Botanic Gardens](https://www.friendsofmaroochybotanicgardens.org.au/wp-content/uploads/2023/10/Olive-backed-Oriole.pdf#page=1)
+- [Noisy Miner, Australian Museum](https://australian.museum/learn/animals/birds/noisy-miner/)
+- [Forest Raven, Museums Victoria](https://collections.museumsvictoria.com.au/species/12393)
+- [Weebill, Australian Museum](https://australian.museum/learn/animals/birds/weebill/)
+- [Shining Bronze-Cuckoo, Museums Victoria](https://collections.museumsvictoria.com.au/species/3369)
+- [Caspian Tern identification, Cornell Lab of Ornithology](https://www.allaboutbirds.org/guide/Caspian_Tern/id)

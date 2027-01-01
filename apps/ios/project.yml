@@ -1,0 +1,63 @@
+name: GardenBirds
+options:
+  deploymentTarget:
+    iOS: '17.0'
+settings:
+  base:
+    SWIFT_VERSION: '5.0'
+    TARGETED_DEVICE_FAMILY: '1,2'
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: '1.0'
+    CURRENT_PROJECT_VERSION: '1'
+targets:
+  GardenBirds:
+    type: application
+    platform: iOS
+    sources: [GardenBirds]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.gardenbirds.community
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: GardenBirds/Info.plist
+      properties:
+        CFBundleDisplayName: Garden Birds
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ITSAppUsesNonExemptEncryption: false
+        NSLocalNetworkUsageDescription: Garden Birds connects to BirdNET on your home Wi-Fi for bird photos and recordings.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+  GardenBirdsTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies: [{target: GardenBirds}]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.gardenbirds.community.tests
+  GardenBirdsUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies: [{target: GardenBirds}]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.gardenbirds.community.uitests
+schemes:
+  GardenBirds:
+    build:
+      targets:
+        GardenBirds: all
+    test:
+      targets: [GardenBirdsTests, GardenBirdsUITests]
